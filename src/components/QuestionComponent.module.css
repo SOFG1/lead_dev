@@ -17,6 +17,15 @@
   white-space: pre-wrap;
 }
 
+.image {
+  display: block;
+  width: 100%;
+ max-width: 225px;
+  height: auto;
+  margin: 14px auto 0;
+  border-radius: 4px;
+}
+
 .tag {
   background-color: #fab95b;
   border-radius: 10px;

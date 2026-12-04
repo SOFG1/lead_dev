@@ -1,4 +1,5 @@
 import type { IQuestion } from '../types/IQuestion';
+import sprintBurndownImage from '../assets/sprint-burndown.png';
 
 export const questions16: Omit<IQuestion, 'id'>[] = [
   {
@@ -37,6 +38,7 @@ Cons:
   {
     title: 'Sprint burndown',
     answer: `A sprint burndown is a graph that shows the remaining sprint work over time. It tracks remaining tasks, story points, or estimated hours against the sprint timeline.`,
+    image: sprintBurndownImage,
     tag: '16 Estimations',
   },
   {

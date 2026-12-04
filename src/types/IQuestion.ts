@@ -5,5 +5,6 @@ export interface IQuestion {
   tag: string;
   answer?: string;
   code?: string;
+  image?: string;
   list?: boolean;
 }

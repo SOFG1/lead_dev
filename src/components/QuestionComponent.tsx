@@ -19,6 +19,13 @@ export const QuestionComponent = ({ question, showAnswer }: Props) => {
       </h2>
       <div style={{ opacity: showAnswer ? 1 : 0 }}>
         <p className={s.answer}>{question.answer}</p>
+        {question.image && (
+          <img
+            className={s.image}
+            src={question.image}
+            alt="Sprint burndown chart"
+          />
+        )}
         <div className={s.codeWrapper}>
           {question.code && (
             <SyntaxHighlighter

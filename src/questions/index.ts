@@ -13,6 +13,7 @@ import { questions12 } from './12communicationProtocols';
 import { questions13 } from './13renderingStrategies';
 import { questions14 } from './14softwarePractices';
 import { questions15 } from './15sdlcMethodologies';
+import { questions16 } from './16estimations';
 
 export const allQuestions = [
   ...questions1,
@@ -30,4 +31,5 @@ export const allQuestions = [
   ...questions13,
   ...questions14,
   ...questions15,
+  ...questions16,
 ];
